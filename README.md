@@ -99,3 +99,26 @@ shopfront/
 ## License
 
 This project is licensed under the MIT License.
+
+---
+
+## 🇫🇷 Français
+
+Vitrine e-commerce moderne et responsive construite avec Next.js, TypeScript, Zustand et Tailwind CSS. Offre une expérience d'achat complète avec navigation produits, recherche, filtrage et gestion du panier.
+
+### Fonctionnalités
+
+- **Catalogue produits** — 12 produits dans 5 catégories (Électronique, Vêtements, Accessoires, Maison, Sport)
+- **Pages produit détaillées** — Description, évaluations, prix et produits similaires
+- **Recherche** — Recherche en temps réel avec résultats en dropdown
+- **Filtrage par catégorie** — Boutons de filtrage en style pilule
+- **Panier complet** — Ajout, suppression, contrôles de quantité et totaux
+- **Tiroir panier** — Panneau coulissant accessible depuis n'importe quelle page
+- **Livraison gratuite** — Barre de progression vers la livraison gratuite (seuil 100$)
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
